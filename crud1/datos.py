@@ -40,11 +40,13 @@ def actulalizar_usuario():
         print( "Usuario no encotrado")
         return
     
-    nuevo_nombre = input('Nuevo nombre: ')
-    nuevo_email = input("Nuevo email: ")
+    nuevo_nombre = input(f"Nuevo nombre ({usuario['nombre']}):" )
+    nuevo_email = input(f"Nuevo email ({usuario['email']}): ")
 
-    usuario["nombre"] = nuevo_nombre
-    usuario["email"] = nuevo_email
+    if nuevo_nombre != "":
+        usuario['nombre'] = nuevo_nombre
+    if nuevo_email != "":
+        usuario['email'] = nuevo_email    
 
     print("Usuario actualizado correctamente")
 
